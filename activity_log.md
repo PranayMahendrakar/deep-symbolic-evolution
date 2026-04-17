@@ -4,3 +4,4 @@
 - [2026-04-17T20:06:48Z] docs: improve inline documentation
 - [2026-04-17T16:25:51Z] feat: add helper utility function
 - [2026-04-17T21:24:18Z] refactor: simplify conditional logic
+- [2026-04-17T20:33:34Z] fix: resolve edge case in input validation
